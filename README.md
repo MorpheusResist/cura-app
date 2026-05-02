@@ -22,6 +22,16 @@ The most sensitive information a human being can carry is a medical diagnosis. C
 - **HealthKit Integration (Future Roadmap)**: To provide a holistic view of patient recovery and vitals tracking.
 - **CoreLocation**: To identify the nearest empanelled PMJAY hospitals for immediate financial assistance.
 
+## Visual Journey
+<p align="center">
+  <img src="assets/screenshots/welcome.png" width="30%" />
+  <img src="assets/screenshots/diagnosis.png" width="30%" />
+  <img src="assets/screenshots/dashboard.png" width="30%" />
+</p>
+<p align="center">
+  <img src="assets/screenshots/plan.png" width="30%" />
+</p>
+
 ## Built With
 - **React Native / Expo**: For a smooth, responsive, and cross-compatible mobile experience.
 - **NativeWind**: A utility-first styling system for a premium, calm aesthetic.
