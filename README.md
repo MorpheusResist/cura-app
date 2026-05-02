@@ -28,5 +28,3 @@ The most sensitive information a human being can carry is a medical diagnosis. C
 - **AsyncStorage**: Local-only persistence for total data sovereignty.
 
 ---
-
-*Built as part of my application to the iOS Student Developer Program 2026-27, SRMIST — because this app deserves to be finished on the platform it was designed for.*
